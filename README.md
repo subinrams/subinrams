@@ -26,7 +26,7 @@ Here are some ideas to get you started:
   <img src="https://komarev.com/ghpvc/?username=subinrams&label=Profile%20Views&color=6C63FF&style=flat" alt="profile views" />
   <a href="https://linkedin.com/in/subinram"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:subinram411@email.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" /></a>
-  <a href="tel:+916374252551"><img src="https://img.shields.io/badge/Phone-25D366?style=flat&logo=whatsapp&logoColor=white" /></a>
+  
 </p>
 
 ---
