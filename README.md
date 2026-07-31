@@ -39,10 +39,6 @@ role: Java Full Stack Developer (Entry-Level)
 location: Tirunelveli, Tamil Nadu, India
 education: "B.Sc. Computer Science, Sun Arts and Science College (2022 - 2025)"
 certification: "Java Full Stack Development - Emax, Nagercoil (2026)"
-currently_working_on: "Sharpening backend skills with Spring & Hibernate"
-currently_learning: "Spring Boot, REST APIs, advanced SQL"
-looking_to_collaborate_on: "Full-stack web projects using Java & MySQL"
-looking_for_help_with: "Real-world backend architecture & deployment practices"
 ask_me_about: [Java, JDBC, Servlets, MVC, MySQL, Full Stack Dev]
 fun_fact: "I built a food-ordering app inspired by Swiggy & Zomato from scratch!"
 ```
